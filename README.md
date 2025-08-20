@@ -1,4 +1,4 @@
-# Split - Fintech Expense Management App
+# Split-FIntech
 
 A modern, full-stack fintech application built with Next.js for smart expense management and expense splitting.
 
